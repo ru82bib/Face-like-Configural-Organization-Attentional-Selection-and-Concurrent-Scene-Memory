@@ -1,0 +1,39 @@
+{
+  "command": "python run_all.py",
+  "isolated_zip_extract": true,
+  "raw_files_present_or_needed": false,
+  "participants": 20,
+  "sessions": 80,
+  "linked_trials": 5760,
+  "scripts_passed": 11,
+  "reference_tables_matched": [
+    "results_v2/contrasts.csv",
+    "results_v2/item_order_sensitivity.csv",
+    "results_v2/cell_descriptives.csv",
+    "results_v2/no_item_descriptives.csv",
+    "results_v2/encoding_response_rates.csv",
+    "results_v2/response_positions.csv",
+    "support_diagnostics.csv",
+    "results_v3/rt_contrasts.csv",
+    "matched_baseline_accuracy/matched_accuracy.csv",
+    "matched_baseline_accuracy/direct_face_nonface.csv",
+    "recognition_dprime/condition_summary.csv",
+    "recognition_dprime/pairwise_comparisons.csv",
+    "recognition_dprime/subset_sensitivity/pairwise_sensitivity.csv",
+    "recognition_dprime/sparse_condition_sensitivity/pairwise_sensitivity.csv"
+  ],
+  "recoded_audit_tables_matched": [
+    "Raiden_Sparse_Session_Trial_Numbers.csv",
+    "Raiden_RT_Review_Trials.csv",
+    "Raiden_Accuracy_And_Sparse_Trial_Index.csv"
+  ],
+  "python": {
+    "python": "3.13.11",
+    "numpy": "2.4.2",
+    "pandas": "3.0.0",
+    "scipy": "1.17.0",
+    "statsmodels": "0.14.6"
+  },
+  "R": "Rscript (R) version 4.6.2 (2026-10-29)",
+  "input_sha256": "02df4ddf28fbab61b1e1f6adf1ab97d332342a4401bb444d9f9f587ec41bcc0d"
+}

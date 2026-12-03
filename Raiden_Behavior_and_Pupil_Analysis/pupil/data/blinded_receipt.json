@@ -1,0 +1,15 @@
+{
+  "plan_sha256": "22b977748ec8d1dcf528986aad4a30b08bffcf4970ddf665f5a62705fd20dcce",
+  "rows": 5760,
+  "strict": 4662,
+  "display_contained": 4296,
+  "scales": {
+    "measurement": "native right-eye pupil area",
+    "scale_population": "strict onset-locked only",
+    "response_pct_sd": 8.171509823435732,
+    "log_pre_sd": 0.15509412884780088
+  },
+  "spotchecks": 480,
+  "features_sha256": "22e955bc341c162ccc1548399d801dbf8708a1662f10fdf70a53b1f0f4afa78f",
+  "provenance": "Outcome-blind frozen window features; release participant codes only."
+}

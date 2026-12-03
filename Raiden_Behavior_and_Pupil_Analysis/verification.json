@@ -1,0 +1,19 @@
+{
+  "behavior_scripts": 11,
+  "behavior_reference_tables": 14,
+  "pupil_reference_tables": 5,
+  "pupil_model_rows_per_language": 44,
+  "participants": 20,
+  "sessions": 80,
+  "linked_trials": 5760,
+  "pupil_strict": 4662,
+  "pupil_display_contained": 4296,
+  "raw_window_spotchecks": 480,
+  "raw_features_byte_identical": true,
+  "derived_only_rerun": "PASS",
+  "local_authorized_HDF_to_model_rerun": "PASS",
+  "raw_sources_in_archive": false,
+  "archive_encryption": "WinZip AES-256",
+  "pupil_feature_sha256": "22e955bc341c162ccc1548399d801dbf8708a1662f10fdf70a53b1f0f4afa78f",
+  "behavior_ledger_sha256": "02df4ddf28fbab61b1e1f6adf1ab97d332342a4401bb444d9f9f587ec41bcc0d"
+}
